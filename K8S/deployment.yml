@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: hotstar
-        image: sevenajay/hotstar:latest
+        image: shailesh49/hotstar:205a471a500018542bb3e93d796ab180ba0b92ab
         ports:
         - containerPort: 3000  # Port your application listens on
